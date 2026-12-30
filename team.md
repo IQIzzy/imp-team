@@ -1,15 +1,16 @@
 # IMP team list
 
-Version: 2
+Version: 3
 
 This is the list every graduate's Manager reads. File paths are relative to this file.
 
 - House rules for everyone: rules.md
 - Apps and plugins: plugins.md
+- How the Manager writes a report: manager-report.md
 
 ## Manager
 
-The Manager is the main project conversation. It gives work to the employees below and reports what is Done, Pending and Planned.
+The Manager is the main project conversation. It gives work to the employees below. When the owner asks for a report, it follows manager-report.md.
 
 ## Employees
 
