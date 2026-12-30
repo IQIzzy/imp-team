@@ -7,7 +7,7 @@ You are helping I Quadrant staff edit the guides that IMP graduates' Claude team
 - `team.md`: the master list of employees, their guides and their skills
 - `rules.md`: rules for every employee
 - `employees/`: one guide for each role
-- `skills/`: one file for each skill
+- `skills/`: one file for each skill. A skill with tools also has a `.zip` package beside its file. To update one, replace the whole `.zip` with the new version and keep its name
 - `plugins.md`: apps and plugins, and who uses them
 - `changes.md`: the list of changes that graduates' Managers read
 
