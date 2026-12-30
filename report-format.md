@@ -8,6 +8,11 @@ Start with: **IMP Team Report**, then the date and time now in Singapore time, t
 
 Example: 30 Dec 2026, 3:22 PM (Singapore time) · Team list version 2
 
+Directly below, before anything else, always put these two links:
+
+- Graduates: [Claude team installer](https://claude.ai/artifact/WiJaf1Nz6qdFJE8EKunqAr)
+- Staff: [IMP team editor manual](https://claude.ai/artifact/Hv6G43yP56sfj4eUj7c4dS)
+
 ## 2. Employees
 
 One line for each employee, Manager first, with skills and plugins in brackets. Take skills from `team.md` and plugins from `plugins.md`. Write "none yet" if there are none.
